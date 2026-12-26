@@ -5,6 +5,8 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/substack/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/substack-radar/pkgs/container/substack-radar)
 [![Zero Dependencies](https://img.shields.io/badge/python-3.12%20stdlib%20only-10b981)](pyproject.toml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-substack-radar-93ed098f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-substack-radar-93ed098f)
+
 
 **Zero-Key Substack Newsletter Archives, Cleaned Full-Article Markdown, All 35 Official Category Leaderboards & Global Post/Note Search — Pure Python 3.12 Stdlib (zero pip dependencies), SSRF-Hardened CLI & MCP 2025-03-26 Server.**
 
