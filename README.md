@@ -5,6 +5,7 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/substack/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/substack-radar/pkgs/container/substack-radar)
 [![Zero Dependencies](https://img.shields.io/badge/python-3.12%20stdlib%20only-10b981)](pyproject.toml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/substack-radar/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/substack-radar)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-substack-radar-93ed098f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-substack-radar-93ed098f)
 
 
@@ -74,6 +75,12 @@ Claude Desktop / Cursor MCP config:
   }
 }
 ```
+
+### Try Online on Glama
+
+View the Substack-Radar MCP server listing on [Glama (`R7lab/substack-radar`)](https://glama.ai/mcp/servers/R7lab/substack-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### MCP Tools
 
