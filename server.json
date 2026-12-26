@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/substack-radar",
+  "title": "Substack-Radar: Newsletters, Leaderboards & Search",
+  "description": "Substack newsletter archives, cleaned Markdown, 35 category leaderboards & global post/Note search.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/substack",
+  "repository": {
+    "url": "https://github.com/R7lab/substack-radar",
+    "source": "github",
+    "id": "1511973071"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/substack-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/substack/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/substack/api/mcp (15 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "substack",
+        "newsletters",
+        "content",
+        "search",
+        "markdown",
+        "research",
+        "media",
+        "web-data"
+      ],
+      "tools": [
+        "get_substack_archive: Fetch latest or top posts with optional full cleaned Markdown body, plain text, paywall status, word count, reactions, comments, restacks, author bylines, and tags from any *.substack.com publication, custom-domain newsletter, @handle, or direct /p/<slug> post URL",
+        "get_substack_leaderboard: Fetch official Substack category leaderboards (paid bestsellers, trending rising, or all top overall) across all 35 Substack categories with rank, domain, author handle, bestseller badge tier, and subscriber order-of-magnitude tiers",
+        "search_substack_posts: Search globally across Substack newsletter posts, publications, and Substack Notes by keyword with opaque cursor pagination and optional full cleaned Markdown enrichment"
+      ]
+    }
+  }
+}
